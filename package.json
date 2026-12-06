@@ -1,0 +1,10 @@
+{
+  "name": "lead-cleaner",
+  "version": "1.0.0",
+  "description": "Cleans a B2B lead list and drafts personalised first emails.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
